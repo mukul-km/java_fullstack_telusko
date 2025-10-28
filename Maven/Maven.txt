@@ -1,0 +1,4 @@
+1. What is maven 
+2. Maven vs Gradle vs Ant ivy
+3. pom vs effective pom
+4. maven archetype

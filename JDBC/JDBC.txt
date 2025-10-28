@@ -1,0 +1,5 @@
+1. what is jdbc
+2. steps of jdbc
+3. statement and its drawback
+4. preparedStatement
+5. callableStatement
